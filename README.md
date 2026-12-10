@@ -1,19 +1,34 @@
 # Skills × MCP 研究实验室
 
-> 目标：从 GitHub 上收集**优质 Skills 与 MCP 项目**，量化 + 定性分析它们的结构与内容，蒸馏成**可复用的技能包**，用于你持续产出高质量的 skill 和 MCP 服务器。
+![License](https://img.shields.io/badge/license-MIT-blue)
+![SKILL.md](https://img.shields.io/badge/SKILL.md-1%2C969-orange)
+![Repos](https://img.shields.io/badge/repos-44-informational)
+![MCP](https://img.shields.io/badge/MCP%20servers-37-success)
+![Packages](https://img.shields.io/badge/skill%20packages-5-brightgreen)
 
-## 一句话结论
+**把 GitHub 上写得好的 Skills 与 MCP 项目拆开看结构，蒸馏成 5 个可直接安装的技能包。**
 
-语料不是"收藏夹"，而是**规则来源**：每个结论都能回溯到具体仓库、文件或统计数字，最终固化成 5 个互相引用的技能包（`03-skills/`）：
+语料不是「收藏夹」，是**规则来源**：每条结论都能回溯到具体仓库、文件或统计数字；8 条结论与直觉相反（例如「加 references 并不会让主文件变短」「禁令对『形状不对』类失败会反噬」）。
 
-| 技能包 | 解决什么 | 何时用 |
-|---|---|---|
-| `skill-authoring` | 怎么写/改/评审一个 SKILL.md 技能包（触发词、渐进式披露、骨架、测试、多宿主） | 「帮我把这套流程做成技能」 |
-| `mcp-authoring` | 怎么写一个可发布的 MCP 服务器（工具契约、schema、分页、token 经济、安全、评测） | 「帮我写个 MCP server」 |
-| `skill-mcp-architect` | 选型：该做 skill 还是 MCP？两层架构怎么分？依赖怎么声明？ | 「我该做哪个 / 怎么组合」 |
-| `skill-mcp-review` | 体检与打分：审查单个 skill / MCP，输出可执行报告 | 「帮我看看这个能不能上线」 |
-| `skill-library-audit` | **批量**体检整个技能库：15 项机械检查、按 P0/P1/P2 排序修复队列、修复前后对比 | 「把这批 skill 整体检查一遍」 |
+📖 **在线阅读**：[lee6257.github.io/skills-mcp-lab](https://lee6257.github.io/skills-mcp-lab/)
 
+## 目录
+
+- [5 个技能包速查](#packages) · [30 秒上手](#quick) · [语料规模](#corpus) · [证据链](#evidence)
+- [目录结构](#tree) · [各宿主安装](#install) · [网络与代理](#proxy) · [已知缺口](#gaps)
+
+<a id="packages"></a>
+## 5 个技能包速查
+
+| 技能包 | 一句话 | 何时用 | 入口 |
+|---|---|---|---|
+| **skill-authoring** | 写/改/评审一个 SKILL.md：触发词公式、渐进式披露、5 类骨架、测试法 | 「帮我把这套流程做成技能」 | [SKILL.md](03-skills/skill-authoring/SKILL.md) |
+| **mcp-authoring** | 写一个可发布的 MCP 服务器：工具契约、schema、分页、安全、10 维评分 | 「帮我写个 MCP server」 | [SKILL.md](03-skills/mcp-authoring/SKILL.md) |
+| **skill-mcp-architect** | 选型：该做 skill 还是 MCP？两层架构怎么分工 | 「我该做哪个 / 怎么组合」 | [SKILL.md](03-skills/skill-mcp-architect/SKILL.md) |
+| **skill-mcp-review** | 单体体检与打分，输出可复检的修复建议 | 「帮我看看这个能不能上线」 | [SKILL.md](03-skills/skill-mcp-review/SKILL.md) |
+| **skill-library-audit** | **批量**体检整个技能库：15 项检查 + P0/P1/P2 修复队列 | 「把这批 skill 整体检查一遍」 | [SKILL.md](03-skills/skill-library-audit/SKILL.md) |
+
+<a id="quick"></a>
 ## 快速开始（四条路径）
 
 **A. 我现在要写一个 skill**
@@ -37,6 +52,7 @@
 3. `05-reports/pattern-library.md`（可直接仿写的模式库）
 4. `02-analysis/02-corpus-map.md`（每个仓库学什么）
 
+<a id="tree"></a>
 ## 目录结构
 
 ```
@@ -68,6 +84,7 @@ skills-mcp-lab/
     └── catalog-skills.csv
 ```
 
+<a id="corpus"></a>
 ## 语料规模（截至本次整理）
 
 | 指标 | 数值 |
@@ -83,6 +100,7 @@ skills-mcp-lab/
 
 > **9 GB 约束**：所有文件合计 215 MB，远低于上限。体积不是瓶颈，网络可达性才是——部分仓库（如 `modelcontextprotocol/python-sdk`、`mcp-spec`、`punkpeye/awesome-mcp-servers`）在克隆窗口内未取到，`00-manifest/clone-log/rescue-status.txt` 有逐次记录，`04-scripts/rescue-clone.ps1` 会在网络恢复后自动补齐。
 
+<a id="evidence"></a>
 ## 证据链（为什么这些规则可信）
 
 ```
@@ -99,6 +117,7 @@ skills-mcp-lab/
 
 关键原则：**规则必须能填进证据表**（见 `03-skills/skill-authoring/references/evidence.md`）。填不进去的，多半是个人偏好而非可迁移规律。
 
+<a id="reproduce"></a>
 ## 复现与更新
 
 ```powershell
@@ -115,6 +134,7 @@ node 04-scripts/build-catalog.mjs       # → catalog-skills.md/.csv
 node 03-skills/skill-authoring/scripts/validate_skill.mjs 03-skills/skill-authoring
 ```
 
+<a id="install"></a>
 ## 如何在各宿主里使用这 5 个技能包
 
 一键安装（会复制并逐个校验）：
@@ -136,6 +156,7 @@ powershell -NoProfile -ExecutionPolicy Bypass -File 04-scripts/install-skills.ps
 | Cursor | 复制到 `.cursor/skills/<name>/`，或让 rules 指向 SKILL.md |
 | 团队分发 | 直接打包整个包目录为 zip（包内不依赖目录外路径） |
 
+<a id="gaps"></a>
 ## 已知缺口
 
 - 语料缺口：部分高星 MCP 仓库（Python SDK、inspector、fastmcp、github-mcp-server、playwright-mcp 等）在克隆窗口内网络不可达；补齐后需重跑 `analyze-mcp.mjs` 并更新报告。
@@ -145,6 +166,7 @@ powershell -NoProfile -ExecutionPolicy Bypass -File 04-scripts/install-skills.ps
 
 
 
+<a id="proxy"></a>
 ## 网络与代理（本机实测）
 
 这台机器上 **git 必须显式挂代理**，否则表现为「偶发成功、多数 21 秒超时」：
