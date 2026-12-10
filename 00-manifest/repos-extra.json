@@ -1,0 +1,22 @@
+{
+  "meta": {
+    "purpose": "第二批候选：补充 skills 生态多样性、MCP 模板与生产级服务器；克隆成功者纳入语料",
+    "note": "网络不稳定，采用逐个重试；失败不影响第一批语料"
+  },
+  "repos": [
+    { "id": "github-awesome-copilot", "repo": "github/awesome-copilot", "category": "skills", "tier": "official", "lang": "md", "why": "GitHub 官方 prompts/instructions/agents 集合，技能化文档的工程组织范例" },
+    { "id": "wshobson-agents", "repo": "wshobson/agents", "category": "skills", "tier": "community", "lang": "md", "why": "高星 subagents/skills 集合，按领域分层的技能组织" },
+    { "id": "contains-studio-agents", "repo": "contains-studio/agents", "category": "skills", "tier": "community", "lang": "md", "why": "超大规模 agent/skill 定义集合，命名与职责边界样本" },
+    { "id": "obra-superpowers-skills", "repo": "obra/superpowers-skills", "category": "skills", "tier": "community", "lang": "md", "why": "superpowers 拆分出的技能库本体（v2 架构）" },
+    { "id": "anthropics-claude-plugins-official", "repo": "anthropics/claude-plugins-official", "category": "skills", "tier": "official", "lang": "md", "why": "官方插件市场中的 skills 打包方式" },
+    { "id": "voltagent-awesome-agent-skills", "repo": "VoltAgent/awesome-agent-skills", "category": "awesome-lists", "tier": "index", "lang": "md", "why": "另一份 agent skills 索引，用于交叉校验高质量标准" },
+    { "id": "cyanheads-obsidian-mcp", "repo": "cyanheads/obsidian-mcp-server", "category": "mcp-servers", "tier": "community", "lang": "ts", "why": "cyanheads 系列服务器之一：文档、配置、错误处理风格统一" },
+    { "id": "mongodb-mcp-server", "repo": "mongodb-js/mongodb-mcp-server", "category": "mcp-servers", "tier": "production", "lang": "ts", "why": "MongoDB 官方 MCP：工具分组、只读模式、连接串安全" },
+    { "id": "stripe-agent-toolkit", "repo": "stripe/agent-toolkit", "category": "mcp-servers", "tier": "production", "lang": "ts", "why": "Stripe MCP 与工具集抽象，金融级错误/权限处理" },
+    { "id": "mcp-use", "repo": "mcp-use/mcp-use", "category": "mcp-tooling", "tier": "framework", "lang": "python", "why": "MCP 客户端/框架层实践，连接管理与工具调用封装" },
+    { "id": "smithery-cli", "repo": "smithery-ai/cli", "category": "mcp-tooling", "tier": "registry", "lang": "ts", "why": "MCP 分发与托管 CLI，server.json/部署形态参考" },
+    { "id": "mcp-create-python-server", "repo": "modelcontextprotocol/create-python-server", "category": "mcp-tooling", "tier": "official", "lang": "python", "why": "官方脚手架：新建 MCP 服务器的最小结构" },
+    { "id": "mcp-create-typescript-server", "repo": "modelcontextprotocol/create-typescript-server", "category": "mcp-tooling", "tier": "official", "lang": "ts", "why": "官方 TS 脚手架：目录/构建/发布约定" },
+    { "id": "mcp-example-remote-server", "repo": "modelcontextprotocol/example-remote-server", "category": "mcp-tooling", "tier": "official", "lang": "ts", "why": "官方远程 MCP 示例：鉴权与 Streamable HTTP" }
+  ]
+}

@@ -1,0 +1,11 @@
+﻿# 第三方语料：仅本地保存，不发布（各自有独立许可证，体积 1.3GB）
+01-corpus/
+
+# 克隆/网络日志
+00-manifest/clone-log/
+
+# 临时文件
+*.tmp
+~$*
+.DS_Store
+Thumbs.db

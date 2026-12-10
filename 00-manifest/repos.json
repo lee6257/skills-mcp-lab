@@ -1,0 +1,41 @@
+{
+  "meta": {
+    "purpose": "高质量 Skills 与 MCP 语料库清单：用于结构/内容分析，并蒸馏为可复用的 skill 创作能力",
+    "budget_bytes_total": 9663676416,
+    "budget_note": "9 GiB 上限；当前清单预计远低于预算",
+    "clone_policy": "git clone --depth 1 --single-branch",
+    "updated": "2026-12-10"
+  },
+  "repos": [
+    { "id": "anthropics-skills", "repo": "anthropics/skills", "category": "skills", "tier": "official", "lang": "multi", "why": "官方 Agent Skills 参考实现：docx/pdf/pptx/xlsx、artifacts-builder、skill-creator、template，是 SKILL.md 格式的事实标准" },
+    { "id": "aws-apex-skills", "repo": "aws-samples/sample-apex-skills", "category": "skills", "tier": "official", "lang": "multi", "why": "AWS APEX 样板：企业级 skills 工程化组织、命名空间、skill-creator 变体" },
+    { "id": "obra-superpowers", "repo": "obra/superpowers", "category": "skills", "tier": "community", "lang": "md", "why": "高质量工作流型 skills（brainstorming/TDD/debugging），渐进式披露与强制流程写法标杆" },
+    { "id": "composio-awesome-claude-skills", "repo": "ComposioHQ/awesome-claude-skills", "category": "awesome-lists", "tier": "index", "lang": "md", "why": "1000+ skills 索引，含分类、场景与质量分层" },
+    { "id": "travisvn-awesome-claude-skills", "repo": "travisvn/awesome-claude-skills", "category": "awesome-lists", "tier": "index", "lang": "md", "why": "老牌精选清单，按来源/领域组织，人工筛选信号强" },
+    { "id": "itgoyo-awesome-claude-code-skills", "repo": "itgoyo/awesome-claude-code-skills", "category": "awesome-lists", "tier": "index", "lang": "md", "why": "按 star 排序的 200 个生态仓库，自带热度基线，便于选出高质量样本" },
+    { "id": "vivy-yi-awesome-skills", "repo": "vivy-yi/awesome-skills", "category": "awesome-lists", "tier": "index", "lang": "md", "why": "341 个 agent skills 仓库全景，覆盖面最广" },
+    { "id": "punkpeye-awesome-mcp-servers", "repo": "punkpeye/awesome-mcp-servers", "category": "awesome-lists", "tier": "index", "lang": "md", "why": "最大 MCP 服务器社区清单，按场景分类，是 MCP 生态主要索引" },
+    { "id": "wong2-awesome-mcp-servers", "repo": "wong2/awesome-mcp-servers", "category": "awesome-lists", "tier": "index", "lang": "md", "why": "最早期的 MCP 清单，官方 README 引用" },
+    { "id": "appcypher-awesome-mcp-servers", "repo": "appcypher/awesome-mcp-servers", "category": "awesome-lists", "tier": "index", "lang": "md", "why": "带语言/标签的 MCP 清单，元数据字段设计值得借鉴" },
+    { "id": "mcp-spec", "repo": "modelcontextprotocol/modelcontextprotocol", "category": "protocol", "tier": "official", "lang": "md", "why": "MCP 协议规范（含 schema）：tools/resources/prompts/sampling/transport/authorization" },
+    { "id": "mcp-ts-sdk", "repo": "modelcontextprotocol/typescript-sdk", "category": "mcp-tooling", "tier": "official", "lang": "ts", "why": "官方 TypeScript SDK：server/client 参考实现与最佳实践源码" },
+    { "id": "mcp-python-sdk", "repo": "modelcontextprotocol/python-sdk", "category": "mcp-tooling", "tier": "official", "lang": "python", "why": "官方 Python SDK：装饰器式工具注册、生命周期、传输实现" },
+    { "id": "mcp-servers", "repo": "modelcontextprotocol/servers", "category": "mcp-servers", "tier": "official", "lang": "ts/python/go", "why": "官方参考服务器合集：filesystem/git/fetch/memory/time 等，工具 schema 与错误处理范式" },
+    { "id": "mcp-inspector", "repo": "modelcontextprotocol/inspector", "category": "mcp-tooling", "tier": "official", "lang": "ts", "why": "官方调试/自测工具，MCP 服务器验证流程必备" },
+    { "id": "fastmcp", "repo": "jlowin/fastmcp", "category": "mcp-tooling", "tier": "framework", "lang": "python", "why": "事实标准的 Python MCP 框架：装饰器、文档字符串转 schema、测试与部署最佳实践" },
+    { "id": "github-mcp-server", "repo": "github/github-mcp-server", "category": "mcp-servers", "tier": "production", "lang": "go", "why": "GitHub 官方 Go 实现：大规模工具集分组、按需工具集(toolsets)、鉴权与远程托管" },
+    { "id": "microsoft-mcp", "repo": "microsoft/mcp", "category": "mcp-servers", "tier": "production", "lang": "dotnet/py/ts", "why": "微软官方 MCP 服务器集合，工程规范与 .NET 实现参考" },
+    { "id": "awslabs-mcp", "repo": "awslabs/mcp", "category": "mcp-servers", "tier": "production", "lang": "python", "why": "AWS 官方 MCP 服务器集合，大型 monorepo 组织与安全性设计" },
+    { "id": "cloudflare-mcp", "repo": "cloudflare/mcp-server-cloudflare", "category": "mcp-servers", "tier": "production", "lang": "ts", "why": "远程(SSE/Streamable HTTP) MCP 与 Workers 部署范式" },
+    { "id": "supabase-mcp", "repo": "supabase-community/supabase-mcp", "category": "mcp-servers", "tier": "production", "lang": "ts", "why": "多特性 MCP：feature groups 开关、只读模式、OAuth，工具设计克制" },
+    { "id": "context7", "repo": "upstash/context7", "category": "mcp-servers", "tier": "production", "lang": "ts", "why": "高星工具型 MCP：文档检索、输出精简、远程托管" },
+    { "id": "serena", "repo": "oraios/serena", "category": "mcp-servers", "tier": "production", "lang": "python", "why": "语义代码检索 MCP，工具集合设计与上下文经济性标杆" },
+    { "id": "mcp-playwright", "repo": "executeautomation/mcp-playwright", "category": "mcp-servers", "tier": "community", "lang": "ts", "why": "浏览器自动化 MCP，工具粒度与返回内容裁剪的实战样本" },
+    { "id": "playwright-mcp", "repo": "microsoft/playwright-mcp", "category": "mcp-servers", "tier": "official", "lang": "ts", "why": "微软官方 Playwright MCP：快照式输出、无障碍树压缩，token 友好设计典范" },
+    { "id": "cyanheads-git-mcp", "repo": "cyanheads/git-mcp-server", "category": "mcp-servers", "tier": "community", "lang": "ts", "why": "社区公认文档/结构优秀样本：README 结构、配置项、工具说明、错误分类" },
+    { "id": "claude-skills-mcp", "repo": "K-Dense-AI/claude-skills-mcp", "category": "mcp-tooling", "tier": "bridge", "lang": "python", "why": "用 MCP 做 skills 的检索与分发（skill↔mcp 融合形态，值得研究的两层架构）" },
+    { "id": "anthropics-claude-code", "repo": "anthropics/claude-code", "category": "skills", "tier": "official", "lang": "md", "why": "宿主端如何消费 skills/plugins 的官方说明与示例，触发机制与目录约定" },
+    { "id": "quickstart-resources", "repo": "modelcontextprotocol/quickstart-resources", "category": "mcp-tooling", "tier": "official", "lang": "ts/python", "why": "官方最小可运行 MCP 服务器/客户端示例，入门结构基线" },
+    { "id": "mcp-registry", "repo": "modelcontextprotocol/registry", "category": "protocol", "tier": "official", "lang": "go", "why": "官方 MCP Registry：server.json 元数据规范与发布流程，关系到分发型 MCP 的工程化" }
+  ]
+}

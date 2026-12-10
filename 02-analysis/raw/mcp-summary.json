@@ -1,0 +1,94 @@
+{
+  "generatedAt": "2026-12-10T05:49:41.182Z",
+  "repos": 37,
+  "skippedEmpty": 7,
+  "withToolRegistrations": 10,
+  "totalTools": 986,
+  "toolCountDistribution": [
+    {
+      "id": "awslabs-mcp",
+      "tools": 175
+    },
+    {
+      "id": "context7",
+      "tools": 2
+    },
+    {
+      "id": "mcp-servers",
+      "tools": 44
+    },
+    {
+      "id": "claude-skills-mcp",
+      "tools": 3
+    },
+    {
+      "id": "fastmcp",
+      "tools": 148
+    },
+    {
+      "id": "mcp-python-sdk",
+      "tools": 132
+    },
+    {
+      "id": "mcp-ts-sdk",
+      "tools": 281
+    },
+    {
+      "id": "mcp-use",
+      "tools": 193
+    },
+    {
+      "id": "quickstart-resources",
+      "tools": 3
+    },
+    {
+      "id": "smithery-cli",
+      "tools": 5
+    }
+  ],
+  "langDistribution": {
+    "py": 12,
+    "ts": 19,
+    "go": 2,
+    "cs": 1,
+    "js": 3
+  },
+  "featureFrequency": {
+    "stdio": 24,
+    "sse": 24,
+    "streamableHttp": 18,
+    "oauth": 26,
+    "zod": 10,
+    "pydantic": 8,
+    "inputSchema": 27,
+    "outputSchema": 21,
+    "annotations": 23,
+    "isError": 28,
+    "pagination": 34,
+    "truncation": 30,
+    "sampling": 21,
+    "resourcesPrim": 12,
+    "promptsPrim": 8,
+    "rateLimit": 31,
+    "logging": 33
+  },
+  "signalFrequency": {
+    "hasTests": 33,
+    "hasCI": 34,
+    "hasDocker": 20,
+    "hasExamples": 19
+  },
+  "readmeMedianChars": 3246,
+  "readmeProbeFrequency": {
+    "install": 20,
+    "config": 9,
+    "usage": 8,
+    "toolsTable": 8,
+    "clientSetup": 13,
+    "security": 4,
+    "contributing": 13,
+    "license": 12,
+    "troubleshooting": 3,
+    "badges": 10
+  }
+}
